@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bgcux2upmswtx"
+path="res://.godot/imported/switch activate.mp3-728c2a2e5ec48324e9b053f302f1d7ca.mp3str"
+
+[deps]
+
+source_file="res://audio/switch activate.mp3"
+dest_files=["res://.godot/imported/switch activate.mp3-728c2a2e5ec48324e9b053f302f1d7ca.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

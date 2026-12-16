@@ -1,0 +1,351 @@
+[gd_scene format=3 uid="uid://c8obanctf227h"]
+
+[ext_resource type="Script" uid="uid://cg8unemy2d64y" path="res://switch.gd" id="1_kqwdv"]
+[ext_resource type="Script" uid="uid://cxgvoedgvrtx0" path="res://mechascene.gd" id="1_wf41o"]
+[ext_resource type="Texture2D" uid="uid://ctyo3sxomdi7n" path="res://image/portrait anim/portrait_1.png" id="2_okikb"]
+[ext_resource type="Texture2D" uid="uid://c83nhenaqra3e" path="res://image/portrait anim/portrait_2.png" id="3_n6irx"]
+[ext_resource type="Texture2D" uid="uid://b4w53h0k5omct" path="res://image/switch anim/switch_6_reset.png" id="4_6p3qc"]
+[ext_resource type="Texture2D" uid="uid://cjk5c5xlfx64w" path="res://image/portrait anim/portrait_3.png" id="4_qrxtv"]
+[ext_resource type="Texture2D" uid="uid://pc14baqncafg" path="res://image/switch anim/switch_2.png" id="5_0weik"]
+[ext_resource type="Texture2D" uid="uid://ckbc1ejwj0lfu" path="res://image/portrait anim/portrait_4.png" id="5_ka38f"]
+[ext_resource type="Script" uid="uid://cban7em8lg2q2" path="res://alarm.gd" id="5_kp26k"]
+[ext_resource type="Texture2D" uid="uid://detospptgv8s" path="res://image/portrait anim/portrait_5.png" id="6_hlvfj"]
+[ext_resource type="Texture2D" uid="uid://dw0rc13sjx3p" path="res://image/switch anim/switch_3.png" id="6_xxu3w"]
+[ext_resource type="Texture2D" uid="uid://banxwqghn8x14" path="res://image/switch anim/switch_4.png" id="7_ogo6w"]
+[ext_resource type="AudioStream" uid="uid://dlp044dbiycxv" path="res://audio/Out of Control.mp3" id="7_okikb"]
+[ext_resource type="AudioStream" uid="uid://bhqrdrid4wms4" path="res://audio/alarm.wav" id="8_0weik"]
+[ext_resource type="Texture2D" uid="uid://ladpm3olk01t" path="res://image/switch anim/switch_5.png" id="8_go0vx"]
+[ext_resource type="Texture2D" uid="uid://c3xg044lcr3jq" path="res://image/switch anim/switch_7.png" id="9_gl1f8"]
+[ext_resource type="AudioStream" path="res://music/alarm.wav" id="9_vuupy"]
+[ext_resource type="Script" uid="uid://coccpinik1fcc" path="res://dragbar.gd" id="10_0sqpy"]
+[ext_resource type="Texture2D" uid="uid://cen011eqolora" path="res://image/switch anim/switch_8.png" id="10_okikb"]
+[ext_resource type="Script" uid="uid://depnsnlom1wi8" path="res://dragbar_moving.gd" id="10_ueamj"]
+[ext_resource type="Texture2D" uid="uid://bs1bdevm64p16" path="res://image/switch anim/switch_9.png" id="11_n6irx"]
+[ext_resource type="Texture2D" uid="uid://b76dwbl30qohr" path="res://image/switch anim/switch_10.png" id="12_qrxtv"]
+[ext_resource type="Texture2D" uid="uid://cb6bdsqi56xsh" path="res://image/switch anim/switch_11.png" id="13_ka38f"]
+[ext_resource type="Texture2D" uid="uid://cm64evr7y4v8x" path="res://image/switch anim/switch_1.png" id="14_hlvfj"]
+[ext_resource type="Texture2D" uid="uid://bpm3rgh23cs5y" path="res://image/alarm_switch_blare_1.png" id="16_iv1ce"]
+[ext_resource type="Texture2D" uid="uid://cor8tnlox26my" path="res://image/alarm_switch_blare_2.png" id="17_hn53l"]
+[ext_resource type="Texture2D" uid="uid://do7okrqx1ohn0" path="res://image/alarm_switch_correct.png" id="18_ywugk"]
+[ext_resource type="Texture2D" uid="uid://bvnfn0j4pkug7" path="res://image/alarm_dragbar_blare_1.png" id="22_6p3qc"]
+[ext_resource type="Texture2D" uid="uid://cta2lj78binh" path="res://image/alarm_dragbar_blare_2.png" id="23_0weik"]
+[ext_resource type="Texture2D" uid="uid://ne2d6ilv8dkm" path="res://image/alarm_dragbar_correct.png" id="24_xxu3w"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ct2ks"]
+load_path = "res://.godot/imported/midground.png-ac36b8365cfbe5d3f71ec89e5e5d4134.ctex"
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gdcde"]
+animations = [{
+"frames": [{
+"duration": 3.0,
+"texture": ExtResource("2_okikb")
+}, {
+"duration": 3.0,
+"texture": ExtResource("3_n6irx")
+}, {
+"duration": 3.0,
+"texture": ExtResource("4_qrxtv")
+}, {
+"duration": 3.0,
+"texture": ExtResource("5_ka38f")
+}, {
+"duration": 3.0,
+"texture": ExtResource("6_hlvfj")
+}, {
+"duration": 2.0,
+"texture": ExtResource("3_n6irx")
+}, {
+"duration": 2.0,
+"texture": ExtResource("4_qrxtv")
+}, {
+"duration": 2.0,
+"texture": ExtResource("6_hlvfj")
+}, {
+"duration": 3.0,
+"texture": ExtResource("3_n6irx")
+}, {
+"duration": 3.0,
+"texture": ExtResource("4_qrxtv")
+}, {
+"duration": 3.0,
+"texture": ExtResource("3_n6irx")
+}, {
+"duration": 3.0,
+"texture": ExtResource("5_ka38f")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 24.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0sevc"]
+size = Vector2(183, 139.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ct2ks"]
+size = Vector2(37, 98)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0sevc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_iv1ce")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_hn53l")
+}],
+"loop": 1,
+"name": &"alarm_ringing",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_ywugk")
+}],
+"loop": 1,
+"name": &"correct",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ct2ks"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_6p3qc")
+}],
+"loop": 1,
+"name": &"down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_0weik")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xxu3w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ogo6w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_go0vx")
+}],
+"loop": 0,
+"name": &"movedown",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_gl1f8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_okikb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_n6irx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_qrxtv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ka38f")
+}],
+"loop": 0,
+"name": &"moveup",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_hlvfj")
+}],
+"loop": 1,
+"name": &"up",
+"speed": 24.0
+}]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7w7su"]
+load_path = "res://.godot/imported/dragbar_frame.png-5acc594a216aec644c8aa03757f113dd.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gdcde"]
+size = Vector2(55.000008, 94.00012)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_jdtb2"]
+load_path = "res://.godot/imported/dragbar_knob.png-d9e5a0679d010e0ff911fbfda2e088dd.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3reog"]
+size = Vector2(73.5, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g3w80"]
+size = Vector2(353, 37)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3levp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_6p3qc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_0weik")
+}],
+"loop": 1,
+"name": &"alarm_ringing",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("24_xxu3w")
+}],
+"loop": 1,
+"name": &"correct",
+"speed": 5.0
+}]
+
+[node name="mechascene" type="Node" unique_id=894712693]
+script = ExtResource("1_wf41o")
+
+[node name="Midground" type="Sprite2D" parent="." unique_id=1960026759]
+position = Vector2(576, 360)
+texture = SubResource("CompressedTexture2D_ct2ks")
+
+[node name="portrait" type="AnimatedSprite2D" parent="." unique_id=1423636983]
+position = Vector2(990, 599)
+sprite_frames = SubResource("SpriteFrames_gdcde")
+frame_progress = 0.49992135
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=201289666]
+stream = ExtResource("7_okikb")
+
+[node name="Switch1" type="Area2D" parent="." unique_id=1812659073]
+position = Vector2(95, 360)
+script = ExtResource("1_kqwdv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Switch1" unique_id=1416394685]
+position = Vector2(32, -10)
+shape = SubResource("RectangleShape2D_0sevc")
+
+[node name="Alarm" type="StaticBody2D" parent="Switch1" unique_id=1469475987]
+position = Vector2(-22, -8)
+script = ExtResource("5_kp26k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Switch1/Alarm" unique_id=1966337190]
+shape = SubResource("RectangleShape2D_ct2ks")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Switch1/Alarm" unique_id=1001663246]
+position = Vector2(9.536743e-07, 1.1920929e-07)
+scale = Vector2(0.745, 1)
+sprite_frames = SubResource("SpriteFrames_0sevc")
+animation = &"correct"
+frame_progress = 0.7270638
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Switch1/Alarm" unique_id=1693412712]
+stream = ExtResource("8_0weik")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Switch1" unique_id=1270891123]
+position = Vector2(69, -11)
+sprite_frames = SubResource("SpriteFrames_ct2ks")
+animation = &"down"
+frame_progress = 0.78458697
+
+[node name="Switch2" type="Area2D" parent="." unique_id=45506489]
+position = Vector2(96, 508)
+script = ExtResource("1_kqwdv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Switch2" unique_id=1652080180]
+position = Vector2(31.5, -9)
+shape = SubResource("RectangleShape2D_0sevc")
+
+[node name="Alarm" type="StaticBody2D" parent="Switch2" unique_id=2025638342]
+position = Vector2(-22, -8)
+script = ExtResource("5_kp26k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Switch2/Alarm" unique_id=721756743]
+shape = SubResource("RectangleShape2D_ct2ks")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Switch2/Alarm" unique_id=162914801]
+position = Vector2(9.536743e-07, 1.1920929e-07)
+scale = Vector2(0.745, 1)
+sprite_frames = SubResource("SpriteFrames_0sevc")
+animation = &"correct"
+frame_progress = 0.6822157
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Switch2/Alarm" unique_id=280665642]
+stream = ExtResource("8_0weik")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Switch2" unique_id=766927185]
+position = Vector2(69, -11)
+sprite_frames = SubResource("SpriteFrames_ct2ks")
+animation = &"down"
+frame_progress = 0.7397967
+
+[node name="Switch3" type="Area2D" parent="." unique_id=319435838]
+position = Vector2(97, 657)
+script = ExtResource("1_kqwdv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Switch3" unique_id=1745650186]
+position = Vector2(31.5, -9)
+shape = SubResource("RectangleShape2D_0sevc")
+
+[node name="Alarm" type="StaticBody2D" parent="Switch3" unique_id=1950657964]
+position = Vector2(-22, -8)
+script = ExtResource("5_kp26k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Switch3/Alarm" unique_id=1265834003]
+shape = SubResource("RectangleShape2D_ct2ks")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Switch3/Alarm" unique_id=660459072]
+position = Vector2(9.536743e-07, 1.1920929e-07)
+scale = Vector2(0.745, 1)
+sprite_frames = SubResource("SpriteFrames_0sevc")
+animation = &"correct"
+frame_progress = 0.6822157
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Switch3/Alarm" unique_id=1317357850]
+stream = ExtResource("8_0weik")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Switch3" unique_id=533264990]
+position = Vector2(69, -11)
+sprite_frames = SubResource("SpriteFrames_ct2ks")
+animation = &"down"
+frame_progress = 0.7397967
+
+[node name="Dragbar" type="Node2D" parent="." unique_id=1611313613]
+position = Vector2(544, 564)
+
+[node name="DragbarBG" type="Sprite2D" parent="Dragbar" unique_id=1871233614]
+rotation = 3.1415925
+texture = SubResource("CompressedTexture2D_7w7su")
+
+[node name="DragbarBox" type="Area2D" parent="Dragbar" unique_id=1362436654]
+position = Vector2(202.00003, -3)
+script = ExtResource("10_0sqpy")
+
+[node name="DragbarCollision" type="CollisionShape2D" parent="Dragbar/DragbarBox" unique_id=1495215206]
+position = Vector2(0, -0.00012207031)
+scale = Vector2(0.9999999, 0.99999905)
+shape = SubResource("RectangleShape2D_gdcde")
+
+[node name="Lever" type="Sprite2D" parent="Dragbar/DragbarBox" unique_id=792001438]
+position = Vector2(-3.8146973e-06, -0.000113487244)
+texture = SubResource("CompressedTexture2D_jdtb2")
+
+[node name="DragbarCorrectPosition" type="Area2D" parent="Dragbar" unique_id=1825986123]
+position = Vector2(201, -4)
+script = ExtResource("10_ueamj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Dragbar/DragbarCorrectPosition" unique_id=2012562968]
+position = Vector2(1, 1)
+shape = SubResource("RectangleShape2D_3reog")
+
+[node name="BarAlarm" type="StaticBody2D" parent="Dragbar" unique_id=193701371]
+position = Vector2(-2, 97)
+script = ExtResource("5_kp26k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Dragbar/BarAlarm" unique_id=589257611]
+shape = SubResource("RectangleShape2D_g3w80")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Dragbar/BarAlarm" unique_id=1825514396]
+position = Vector2(0.24998093, 0.25000858)
+sprite_frames = SubResource("SpriteFrames_3levp")
+animation = &"correct"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Dragbar/BarAlarm" unique_id=742970583]
+stream = ExtResource("9_vuupy")

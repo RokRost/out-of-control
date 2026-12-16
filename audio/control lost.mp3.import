@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bk3vtoqqg84c8"
+path="res://.godot/imported/control lost.mp3-ad40bae0fbb7c4af34ab8d6e0fb87768.mp3str"
+
+[deps]
+
+source_file="res://audio/control lost.mp3"
+dest_files=["res://.godot/imported/control lost.mp3-ad40bae0fbb7c4af34ab8d6e0fb87768.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

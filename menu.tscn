@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://bxfpeqbpg2ufe"]
+
+[ext_resource type="Script" uid="uid://cyc5gt156l7rw" path="res://menubutton.gd" id="1_mae5d"]
+[ext_resource type="Texture2D" path="res://images/startbuttonhover.png" id="2_4hy44"]
+[ext_resource type="Texture2D" path="res://images/startbutton.png" id="3_ytr4m"]
+[ext_resource type="AudioStream" path="res://music/control panel.mp3" id="4_4hy44"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0sevc"]
+size = Vector2(181, 181)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0sevc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_4hy44")
+}],
+"loop": 1,
+"name": &"hover",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_ytr4m")
+}],
+"loop": 1,
+"name": &"standard",
+"speed": 5.0
+}]
+
+[node name="menu" type="Node" unique_id=1977040887]
+
+[node name="menubutton" type="Area2D" parent="." unique_id=1311471334]
+position = Vector2(603, 334)
+script = ExtResource("1_mae5d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="menubutton" unique_id=128650602]
+position = Vector2(0.25001526, 0.25)
+shape = SubResource("RectangleShape2D_0sevc")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="menubutton" unique_id=1087535088]
+position = Vector2(0.37503052, 0.37501526)
+scale = Vector2(0.8178734, 0.8178734)
+sprite_frames = SubResource("SpriteFrames_0sevc")
+animation = &"hover"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="menubutton" unique_id=1525738269]
+stream = ExtResource("4_4hy44")

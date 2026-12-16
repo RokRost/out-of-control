@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://byea5u4fnofr7"
+path="res://.godot/imported/control panel.mp3-3f28483ca7907f5be68ca185a0beb9a2.mp3str"
+
+[deps]
+
+source_file="res://audio/control panel.mp3"
+dest_files=["res://.godot/imported/control panel.mp3-3f28483ca7907f5be68ca185a0beb9a2.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.03
+bpm=130.0
+beat_count=112
+bar_beats=4
